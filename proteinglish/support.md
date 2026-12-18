@@ -46,6 +46,7 @@ iOS 15.0 以降の iPhone・iPad
 
 - [プライバシーポリシー](privacy)
 - [利用規約（Apple 標準 EULA）](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+- [特定商取引法に基づく表記](tokushoho)
 
 ---
 
